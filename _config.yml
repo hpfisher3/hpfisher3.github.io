@@ -80,11 +80,11 @@ analytics:
 
 # Site Author
 author:
-  name             : "Welcome!"
-  avatar           : "profile.png"
+  name             : "Harrison Fisher"
+  avatar           : "profile.jpg"
   bio              : "PhD candidate in Biomedical Engineering at Boston University (visiting student at MIT), studying dopamine, sleep, and arousal states with trimodal PET-EEG-fMRI imaging"
   location         : "Boston, MA"
-  employer         : "Lewis NeuroLab, MIT / Boston University"
+  employer         : "[Lewis NeuroLab](https://www.lewisneurolab.org/), MIT / BU"
   pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=Harrison+Fisher"
   googlescholar    : "https://scholar.google.com/citations?user=jkALczsAAAAJ&hl=en&authuser=1&oi=ao"
   email            :
@@ -175,16 +175,10 @@ kramdown:
 
 # Collections
 collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
   publications:
     output: true
     permalink: /:collection/:path/
   portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
     output: true
     permalink: /:collection/:path/
   conferences:
