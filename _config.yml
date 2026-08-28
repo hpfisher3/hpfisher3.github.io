@@ -84,7 +84,7 @@ author:
   avatar           : "profile.jpg"
   bio              : "PhD candidate in Biomedical Engineering at Boston University (visiting student at MIT), studying dopamine, sleep, and arousal states with trimodal PET-EEG-fMRI imaging"
   location         : "Boston, MA"
-  employer         : "[Lewis NeuroLab](https://www.lewisneurolab.org/), MIT / BU"
+  employer         : "<a href=\"https://www.lewisneurolab.org/\">Lewis NeuroLab</a>, MIT / BU"
   pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=Harrison+Fisher"
   googlescholar    : "https://scholar.google.com/citations?user=jkALczsAAAAJ&hl=en&authuser=1&oi=ao"
   email            :
