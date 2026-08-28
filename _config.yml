@@ -82,9 +82,9 @@ analytics:
 author:
   name             : "Welcome!"
   avatar           : "profile.png"
-  bio              : "I am a research technologist in the Napadow Lab at the Martinos Center for Biomedical Imaging studying pain with neuroimaging"
+  bio              : "PhD candidate in Biomedical Engineering at Boston University (visiting student at MIT), studying dopamine, sleep, and arousal states with trimodal PET-EEG-fMRI imaging"
   location         : "Boston, MA"
-  employer         : "MGH, Radiology"
+  employer         : "Lewis NeuroLab, MIT / Boston University"
   pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=Harrison+Fisher"
   googlescholar    : "https://scholar.google.com/citations?user=jkALczsAAAAJ&hl=en&authuser=1&oi=ao"
   email            :
@@ -103,7 +103,7 @@ author:
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         :
-  orcid            : "http://orcid.org/yourorcidurl"
+  orcid            : "https://orcid.org/0000-0002-6800-3107"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
