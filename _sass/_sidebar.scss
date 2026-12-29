@@ -226,7 +226,6 @@
     align-items: baseline;
     margin-bottom: 5px;
     padding: 2px 5px 2px 0;
-    font-size: $type-size-5;
     white-space: normal;
 
     i {
@@ -256,4 +255,10 @@
       text-decoration: underline;
     }
   }
+}
+
+/* All sidebar profile items (location, affiliation, links) share one size,
+   overriding the theme's smaller `.sidebar li` size */
+.sidebar .author__urls li {
+  font-size: $type-size-5;
 }
