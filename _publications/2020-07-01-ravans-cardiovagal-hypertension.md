@@ -1,9 +1,11 @@
 ---
 title: "Modulatory Effects of Respiratory-Gated Auricular Vagal Nerve Stimulation on Cardiovagal Activity in Hypertension"
-collection: publications
-permalink: /publication/2020-07-01-ravans-cardiovagal-hypertension
-excerpt: 'Respiratory-gated auricular vagal nerve stimulation modulates cardiovagal activity in patients with hypertension.'
+collection: "publications"
 date: 2020-07-01
-venue: 'Annual International Conference of the IEEE Engineering in Medicine and Biology Society'
-citation: 'Staley R, Garcia RG, Stowell J, Sclocco R, Fisher HP, Napadow V, Goldstein JM, Barbieri R. (2020, July). &quot;Modulatory Effects of Respiratory-Gated Auricular Vagal Nerve Stimulation on Cardiovagal Activity in Hypertension.&quot; <i>Annu Int Conf IEEE Eng Med Biol Soc</i>. 2020:2581-2584.'
+authors: "Staley R, Garcia RG, Stowell J, Sclocco R, Fisher HP, Napadow V, Goldstein JM, Barbieri R"
+venue: "42nd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)"
+details: "2581–2584"
+paperurl: "https://doi.org/10.1109/EMBC44109.2020.9175768"
 ---
+
+<!-- Optional: write an elaboration here (markdown). It appears below the reference. -->

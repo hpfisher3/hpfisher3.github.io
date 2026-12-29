@@ -243,3 +243,23 @@
     }
   }
 }
+
+/* Publications & conferences list */
+.publication {
+  .publication__reference,
+  .publication__meta,
+  .publication__note {
+    margin: 0 0 0.25em;
+    font-size: $type-size-6;
+  }
+
+  .publication__meta,
+  .publication__note {
+    color: $gray;
+  }
+
+  .publication__elaboration {
+    margin-top: 0.5em;
+    font-size: $type-size-6;
+  }
+}

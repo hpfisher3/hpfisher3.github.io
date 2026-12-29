@@ -1,0 +1,53 @@
+{% comment %}
+  Renders one publication as: linked title, full reference (with my name bolded),
+  and an optional elaboration taken from the body of the publication's .md file.
+
+  Front matter fields used:
+    title     (required)
+    authors   e.g. "Fisher HP, Lewis LD"  (names listed in site.bold_author_names are bolded)
+    venue     journal / proceedings name (italicised)
+    details   volume(issue): pages, e.g. "13(7): e0199070"
+    date      used for ordering and the displayed month/year
+    paperurl  link to the article (title is linked only if this is set)
+    status    optional, e.g. "In preparation" (replaces the date)
+    note      optional short line under the reference, e.g. "*Equal contribution"
+{% endcomment %}
+
+{% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" | strip %}
+
+{% assign authors = post.authors %}
+{% for name in site.bold_author_names %}
+  {% capture bolded %}<strong>{{ name }}</strong>{% endcapture %}
+  {% assign authors = authors | replace: name, bolded %}
+{% endfor %}
+
+{% assign elaboration = post.content | strip %}
+{% assign elaboration_text = elaboration | strip_html | strip %}
+
+<div class="list__item">
+  <article class="archive__item publication" itemscope itemtype="http://schema.org/ScholarlyArticle">
+    <h2 class="archive__item-title" itemprop="headline">
+      {% if post.paperurl %}
+        <a href="{{ post.paperurl }}" target="_blank" rel="noopener">{{ title }}</a>
+      {% else %}
+        {{ title }}
+      {% endif %}
+    </h2>
+
+    <p class="publication__reference">
+      {% if post.authors %}{{ authors }}. {% endif %}
+      {% if post.status %}
+        {{ post.status }}{% if post.venue %}, <i>{{ post.venue }}</i>{% endif %}.
+      {% else %}
+        {% if post.venue %}<i>{{ post.venue }}</i>{% if post.details %}, {{ post.details }}{% endif %}. {% endif %}
+        {{ post.date | date: "%B %Y" }}.
+      {% endif %}
+    </p>
+
+    {% if post.note %}<p class="publication__note">{{ post.note }}</p>{% endif %}
+
+    {% if elaboration_text != "" %}
+      <div class="publication__elaboration">{{ elaboration | markdownify }}</div>
+    {% endif %}
+  </article>
+</div>

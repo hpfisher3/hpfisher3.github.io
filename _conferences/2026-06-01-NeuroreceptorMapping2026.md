@@ -1,11 +1,11 @@
 ---
 title: "Systematic biases in [11C]raclopride kinetic modeling: impact of dopamine response timing and shape"
-collection: conferences
+collection: "conferences"
 type: "Poster"
-permalink: /conferences/2026-06-01-NeuroreceptorMapping2026
 venue: "Neuroreceptor Mapping"
-date: 2026-06-01
 location: ""
+date: 2026-06-01
+authors: "Fisher HP, Mandeville J, Lewis LD, Sander C"
 ---
 
-Fisher HP, Mandeville J, Lewis LD, Sander C. Poster presentation.
+<!-- Optional: write an elaboration here (markdown). It appears below the reference. -->

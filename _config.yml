@@ -174,15 +174,19 @@ kramdown:
 
 
 # Collections
+# Author names to bold in publication / conference author lists
+bold_author_names:
+  - "Fisher HP"
+
 collections:
   publications:
-    output: true
+    output: false # no per-item pages; titles link straight to the article
     permalink: /:collection/:path/
   portfolio:
     output: true
     permalink: /:collection/:path/
   conferences:
-    output: true
+    output: false # no per-item pages; titles link straight to the abstract
     permalink: /:collection/:path/
 
 

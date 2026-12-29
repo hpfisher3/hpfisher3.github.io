@@ -1,11 +1,12 @@
 ---
 title: "Acute Effects of Respiratory-gated Auricular Vagal Afferent Nerve Stimulation (RAVANS) in the Modulation of Blood Pressure in Hypertensive Patients"
-collection: conferences
+collection: "conferences"
 type: "Talk"
-permalink: /conferences/2018-09-01-ComputingInCardiology2018
 venue: "Computing in Cardiology"
-date: 2018-09-01
 location: "Maastricht, Netherlands"
+date: 2018-09-01
+authors: "Fisher HP, Stowell J, Garcia R, Sclocco R, Goldstein J, Napadow V, Barbieri R"
+link: "https://doi.org/10.22489/CinC.2018.346"
 ---
 
-Fisher HP, Stowell J, Garcia R, Sclocco R, Goldstein R, Napadow V, Barbieri R. Oral presentation in the closing plenary session.
+Oral presentation in the closing plenary session.
